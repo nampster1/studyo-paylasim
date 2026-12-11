@@ -2,7 +2,6 @@ name: paylasim
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 16 * * *'
     - cron: '5 16 * * *'
     - cron: '10 16 * * *'
     - cron: '15 16 * * *'
